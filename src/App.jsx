@@ -212,6 +212,16 @@ function App() {
             <div><span>Current stage</span><strong>Figma prototype and full-stack planning</strong></div>
             <div><span>Core value</span><strong>Turn roster and cap complexity into guided decisions</strong></div>
           </div>
+          <div className="hero-actions">
+            <a
+              href="https://float-glaze-19368322.figma.site/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="prototype-button"
+            >
+              View Interactive Prototype
+            </a>
+          </div>
         </div>
         <div className="hero-image-wrap">
           <img src={imagePath('hero_dashboard_cover.png')} alt="Signal Sports CapLab dashboard preview" />
